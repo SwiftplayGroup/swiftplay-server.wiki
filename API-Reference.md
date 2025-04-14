@@ -1,6 +1,8 @@
 # Users
 ## Create new user
-> `[POST] /users`
+```
+[POST] /users
+```
 
 ### Body parameters
 | Name | Value | Required? |
