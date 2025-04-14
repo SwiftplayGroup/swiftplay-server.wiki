@@ -7,19 +7,19 @@
 Adds a new user object to the database.
 
 ### Request body
-| Name | Type | Value | Required? |
+| Name | Type | Required? | Description |
 | :- | :- | :- | :- |
-| `emailAddress` | String (1 - 128 characters) | The user's email address. | Yes |
-| `username` | String (1 - 32 characters) | The user's username. | Yes |
-| `password` | String (1 - 128 characters) | The user's password. | Yes |
+| `emailAddress` | String (1 - 128 characters) | Yes | The user's email address. | 
+| `username` | String (1 - 32 characters) | Yes | The user's username. | 
+| `password` | String (1 - 128 characters) | Yes | The user's password. | 
 
 ### Response body
-| Name | Type | Value |
+| Name | Type | Description |
 | :- | :- | :- |
 | `userID` | String | The user's account ID. |
 
 ### Status codes
-| Status code | Message |
+| Status code | Description |
 | :- | :- |
 | 201 | User account created. |
 | 400 | Invalid body parameters. |
