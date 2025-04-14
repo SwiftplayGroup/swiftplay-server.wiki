@@ -6,12 +6,17 @@
 
 Adds a new user object to the database.
 
-### Body parameters
+### Request body
 | Name | Type | Value | Required? |
 | :- | :- | :- | :- |
 | `emailAddress` | String (1 - 128 characters) | The user's email address. | Yes |
 | `username` | String (1 - 32 characters) | The user's username. | Yes |
 | `password` | String (1 - 128 characters) | The user's password. | Yes |
+
+### Response body
+| Name | Type | Value |
+| :- | :- | :- |
+| `userID` | String | The user's account ID. |
 
 ### Status codes
 | Status code | Message |
