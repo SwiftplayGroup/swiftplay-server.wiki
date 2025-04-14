@@ -4,7 +4,7 @@
 | `_id` | String | The user's ID. |
 | `username` | String | The user's username. |
 | `emailAddress` | String? | The user's email address. May be hidden depending on the user's privacy settings. |
-| `permissionOverrides` | [Permission override](#permission-override-object) | An object containing permission levels. |
+| `permissionOverrides` | [Permission override object](#permission-override-object) | An object containing permission levels. |
 
 # User creation response object
 | Name | Type | Description |
@@ -14,4 +14,4 @@
 # Permission override object
 | Name | Type | Description |
 | :- | :- | :- |
-| Varies | Permission override \| Number | This is either a permission level, or another permission override. |
+| Varies | Permission override object \| Number | This is either a permission level, or another permission override. |
