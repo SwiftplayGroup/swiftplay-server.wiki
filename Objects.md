@@ -1,4 +1,4 @@
-# User object
+# User account object
 | Name | Type | Description |
 | :- | :- | :- |
 | `_id` | String | The user's ID. |

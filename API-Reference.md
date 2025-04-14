@@ -1,5 +1,5 @@
 # Users
-## Create new user
+## Create a new user account
 ```
 [POST] /users
 ```
@@ -21,12 +21,12 @@ Adds a new user object to the database. Returns a [user creation response object
 | 409 | An account with a similar username is being used. Try using another username. |
 | 500 | Internal server error. Try again later. |
 
-## Get authenticated user
+## Get authenticated user account
 ```
 [GET] /user
 ```
 
-Returns a [user object](./Objects#objects) containing information about the authenticated user.
+Returns a [user account object](./Objects#user-account-object) containing information about the authenticated user.
 
 ### Request body
 None.
@@ -36,4 +36,21 @@ None.
 | :- | :- |
 | 200 | User object returned. |
 | 401 | User is unauthenticated. Include valid and active `account-id` and `token` headers, then try again. |
+| 500 | Internal server error. Try again later. |
+
+## Get a specific user account
+```
+[GET] /users/:userID
+```
+
+Returns a [user object](./Objects#user-account-object) containing information about the specified user account.
+
+### Request body
+None.
+
+### Status codes
+| Status code | Description |
+| :- | :- |
+| 200 | User object returned. |
+| 404 | User not found. Check the user ID and try again. |
 | 500 | Internal server error. Try again later. |
