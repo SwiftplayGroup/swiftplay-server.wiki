@@ -4,7 +4,7 @@
 [POST] /users
 ```
 
-Adds a new user object to the database. Returns a [user creation response object](./Objects.md#user-creation-response-object).
+Adds a new user object to the database. Returns a [user creation response object](./Objects#user-creation-response-object).
 
 ### Request body
 | Name | Type | Required? | Description |
@@ -26,7 +26,7 @@ Adds a new user object to the database. Returns a [user creation response object
 [GET] /user
 ```
 
-Returns a [user object](./Objects.md#objects) containing information about the authenticated user.
+Returns a [user object](./Objects#objects) containing information about the authenticated user.
 
 ### Request body
 None.
