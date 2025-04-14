@@ -54,3 +54,20 @@ None.
 | 200 | User object returned. |
 | 404 | User not found. Check the user ID and try again. |
 | 500 | Internal server error. Try again later. |
+
+## Get a specific user's liked runs
+```
+[GET] /users/:userID/likes
+```
+
+Returns a list of [like objects](./Objects#like-object).
+
+### Request body
+None.
+
+### Status codes
+| Status code | Description |
+| :- | :- |
+| 200 | Like objects returned. |
+| 404 | User not found. Check the user ID and try again. |
+| 500 | Internal server error. Try again later. |
